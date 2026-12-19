@@ -26,12 +26,13 @@ jobs:
           export DEBIAN_FRONTEND=noninteractive
           echo "== 1 apt =="
           apt-get update || true
-          apt-get install -y --no-install-recommends git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file || true
+          apt-get install -y --no-install-recommends build-essential bison flex git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file zlib1g-dev || true
+          which make gcc || exit 10
           echo "== 2 clone =="
           git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src || exit 11
           echo "== 3 toolchain =="
           cd src/toolchain-mipsel && sh dl_toolchain.sh || exit 12
-          cd /github/workspace 2>/dev/null || cd "$GITHUB_WORKSPACE"
+          cd "$GITHUB_WORKSPACE"
           echo "== 4 build =="
           cd src/trunk && fakeroot ./build_firmware_ci NEWIFI || exit 13
           echo "== 5 images =="
@@ -40,13 +41,12 @@ jobs:
           SH
           bash /tmp/run.sh > /tmp/ci.log 2>&1 || echo "SCRIPT_EXIT=$?" >> /tmp/ci.log
           tail -n 30 /tmp/ci.log || true
-          grep -n -m 8 -E "(error|Error|错误|exit [0-9]+|No such|not found)" /tmp/ci.log | sed 's/^/::error::/' || true
+          grep -n -m 8 -E "(error:|Error |错误|exit [0-9]+|No such file|command not found)" /tmp/ci.log | sed 's/^/::error::/' || true
 
       - name: upload log to repo
         if: always()
         run: |
           tail -c 30000 /tmp/ci.log > /tmp/ci_tail.log || true
-          ls -l /tmp/ci_tail.log || true
           python3 - <<'PY' || true
           import base64, json, os, urllib.request
           repo = os.environ['REPO']; token = os.environ['GITHUB_TOKEN']
