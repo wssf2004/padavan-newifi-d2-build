@@ -1,232 +1,4 @@
-deb ...
-Unpacking gcc-9-base:amd64 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package libisl22:amd64.
-Preparing to unpack .../042-libisl22_0.22.1-1_amd64.deb ...
-Unpacking libisl22:amd64 (0.22.1-1) ...
-Selecting previously unselected package libmpfr6:amd64.
-Preparing to unpack .../043-libmpfr6_4.0.2-1_amd64.deb ...
-Unpacking libmpfr6:amd64 (4.0.2-1) ...
-Selecting previously unselected package libmpc3:amd64.
-Preparing to unpack .../044-libmpc3_1.1.0-1_amd64.deb ...
-Unpacking libmpc3:amd64 (1.1.0-1) ...
-Selecting previously unselected package cpp-9.
-Preparing to unpack .../045-cpp-9_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking cpp-9 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package cpp.
-Preparing to unpack .../046-cpp_4%3a9.3.0-1ubuntu2_amd64.deb ...
-Unpacking cpp (4:9.3.0-1ubuntu2) ...
-Selecting previously unselected package libcc1-0:amd64.
-Preparing to unpack .../047-libcc1-0_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libcc1-0:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libgomp1:amd64.
-Preparing to unpack .../048-libgomp1_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libgomp1:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libitm1:amd64.
-Preparing to unpack .../049-libitm1_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libitm1:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libatomic1:amd64.
-Preparing to unpack .../050-libatomic1_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libatomic1:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libasan5:amd64.
-Preparing to unpack .../051-libasan5_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking libasan5:amd64 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package liblsan0:amd64.
-Preparing to unpack .../052-liblsan0_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking liblsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libtsan0:amd64.
-Preparing to unpack .../053-libtsan0_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libtsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libubsan1:amd64.
-Preparing to unpack .../054-libubsan1_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libubsan1:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libquadmath0:amd64.
-Preparing to unpack .../055-libquadmath0_10.5.0-1ubuntu1~20.04_amd64.deb ...
-Unpacking libquadmath0:amd64 (10.5.0-1ubuntu1~20.04) ...
-Selecting previously unselected package libgcc-9-dev:amd64.
-Preparing to unpack .../056-libgcc-9-dev_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking libgcc-9-dev:amd64 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package gcc-9.
-Preparing to unpack .../057-gcc-9_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking gcc-9 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package gcc.
-Preparing to unpack .../058-gcc_4%3a9.3.0-1ubuntu2_amd64.deb ...
-Unpacking gcc (4:9.3.0-1ubuntu2) ...
-Selecting previously unselected package libstdc++-9-dev:amd64.
-Preparing to unpack .../059-libstdc++-9-dev_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking libstdc++-9-dev:amd64 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package g++-9.
-Preparing to unpack .../060-g++-9_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
-Unpacking g++-9 (9.4.0-1ubuntu1~20.04.2) ...
-Selecting previously unselected package g++.
-Preparing to unpack .../061-g++_4%3a9.3.0-1ubuntu2_amd64.deb ...
-Unpacking g++ (4:9.3.0-1ubuntu2) ...
-Selecting previously unselected package make.
-Preparing to unpack .../062-make_4.2.1-1.2_amd64.deb ...
-Unpacking make (4.2.1-1.2) ...
-Selecting previously unselected package libdpkg-perl.
-Preparing to unpack .../063-libdpkg-perl_1.19.7ubuntu3.2_all.deb ...
-Unpacking libdpkg-perl (1.19.7ubuntu3.2) ...
-Selecting previously unselected package patch.
-Preparing to unpack .../064-patch_2.7.6-6_amd64.deb ...
-Unpacking patch (2.7.6-6) ...
-Selecting previously unselected package dpkg-dev.
-Preparing to unpack .../065-dpkg-dev_1.19.7ubuntu3.2_all.deb ...
-Unpacking dpkg-dev (1.19.7ubuntu3.2) ...
-Selecting previously unselected package build-essential.
-Preparing to unpack .../066-build-essential_12.8ubuntu1.1_amd64.deb ...
-Unpacking build-essential (12.8ubuntu1.1) ...
-Selecting previously unselected package libbrotli1:amd64.
-Preparing to unpack .../067-libbrotli1_1.0.7-6ubuntu0.1_amd64.deb ...
-Unpacking libbrotli1:amd64 (1.0.7-6ubuntu0.1) ...
-Selecting previously unselected package libroken18-heimdal:amd64.
-Preparing to unpack .../068-libroken18-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libroken18-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libasn1-8-heimdal:amd64.
-Preparing to unpack .../069-libasn1-8-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libasn1-8-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libheimbase1-heimdal:amd64.
-Preparing to unpack .../070-libheimbase1-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libheimbase1-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libhcrypto4-heimdal:amd64.
-Preparing to unpack .../071-libhcrypto4-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libhcrypto4-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libwind0-heimdal:amd64.
-Preparing to unpack .../072-libwind0-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libwind0-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libhx509-5-heimdal:amd64.
-Preparing to unpack .../073-libhx509-5-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libhx509-5-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libkrb5-26-heimdal:amd64.
-Preparing to unpack .../074-libkrb5-26-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libkrb5-26-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libheimntlm0-heimdal:amd64.
-Preparing to unpack .../075-libheimntlm0-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libheimntlm0-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libgssapi3-heimdal:amd64.
-Preparing to unpack .../076-libgssapi3-heimdal_7.7.0+dfsg-1ubuntu1.4_amd64.deb ...
-Unpacking libgssapi3-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Selecting previously unselected package libsasl2-modules-db:amd64.
-Preparing to unpack .../077-libsasl2-modules-db_2.1.27+dfsg-2ubuntu0.1_amd64.deb ...
-Unpacking libsasl2-modules-db:amd64 (2.1.27+dfsg-2ubuntu0.1) ...
-Selecting previously unselected package libsasl2-2:amd64.
-Preparing to unpack .../078-libsasl2-2_2.1.27+dfsg-2ubuntu0.1_amd64.deb ...
-Unpacking libsasl2-2:amd64 (2.1.27+dfsg-2ubuntu0.1) ...
-Selecting previously unselected package libldap-common.
-Preparing to unpack .../079-libldap-common_2.4.49+dfsg-2ubuntu1.10_all.deb ...
-Unpacking libldap-common (2.4.49+dfsg-2ubuntu1.10) ...
-Selecting previously unselected package libldap-2.4-2:amd64.
-Preparing to unpack .../080-libldap-2.4-2_2.4.49+dfsg-2ubuntu1.10_amd64.deb ...
-Unpacking libldap-2.4-2:amd64 (2.4.49+dfsg-2ubuntu1.10) ...
-Selecting previously unselected package libnghttp2-14:amd64.
-Preparing to unpack .../081-libnghttp2-14_1.40.0-1ubuntu0.3_amd64.deb ...
-Unpacking libnghttp2-14:amd64 (1.40.0-1ubuntu0.3) ...
-Selecting previously unselected package librtmp1:amd64.
-Preparing to unpack .../082-librtmp1_2.4+20151223.gitfa8646d.1-2build1_amd64.deb ...
-Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build1) ...
-Selecting previously unselected package libssh-4:amd64.
-Preparing to unpack .../083-libssh-4_0.9.3-2ubuntu2.5_amd64.deb ...
-Unpacking libssh-4:amd64 (0.9.3-2ubuntu2.5) ...
-Selecting previously unselected package libcurl4:amd64.
-Preparing to unpack .../084-libcurl4_7.68.0-1ubuntu2.25_amd64.deb ...
-Unpacking libcurl4:amd64 (7.68.0-1ubuntu2.25) ...
-Selecting previously unselected package curl.
-Preparing to unpack .../085-curl_7.68.0-1ubuntu2.25_amd64.deb ...
-Unpacking curl (7.68.0-1ubuntu2.25) ...
-Selecting previously unselected package xml-core.
-Preparing to unpack .../086-xml-core_0.18+nmu1_all.deb ...
-Unpacking xml-core (0.18+nmu1) ...
-Selecting previously unselected package docutils-common.
-Preparing to unpack .../087-docutils-common_0.16+dfsg-2_all.deb ...
-Unpacking docutils-common (0.16+dfsg-2) ...
-Selecting previously unselected package libfakeroot:amd64.
-Preparing to unpack .../088-libfakeroot_1.24-1_amd64.deb ...
-Unpacking libfakeroot:amd64 (1.24-1) ...
-Selecting previously unselected package fakeroot.
-Preparing to unpack .../089-fakeroot_1.24-1_amd64.deb ...
-Unpacking fakeroot (1.24-1) ...
-Selecting previously unselected package libcroco3:amd64.
-Preparing to unpack .../090-libcroco3_0.6.13-1ubuntu0.1_amd64.deb ...
-Unpacking libcroco3:amd64 (0.6.13-1ubuntu0.1) ...
-Selecting previously unselected package gettext.
-Preparing to unpack .../091-gettext_0.19.8.1-10build1_amd64.deb ...
-Unpacking gettext (0.19.8.1-10build1) ...
-Selecting previously unselected package libcurl3-gnutls:amd64.
-Preparing to unpack .../092-libcurl3-gnutls_7.68.0-1ubuntu2.25_amd64.deb ...
-Unpacking libcurl3-gnutls:amd64 (7.68.0-1ubuntu2.25) ...
-Selecting previously unselected package liberror-perl.
-Preparing to unpack .../093-liberror-perl_0.17029-1_all.deb ...
-Unpacking liberror-perl (0.17029-1) ...
-Selecting previously unselected package git-man.
-Preparing to unpack .../094-git-man_1%3a2.25.1-1ubuntu3.14_all.deb ...
-Unpacking git-man (1:2.25.1-1ubuntu3.14) ...
-Selecting previously unselected package git.
-Preparing to unpack .../095-git_1%3a2.25.1-1ubuntu3.14_amd64.deb ...
-Unpacking git (1:2.25.1-1ubuntu3.14) ...
-Selecting previously unselected package gperf.
-Preparing to unpack .../096-gperf_3.1-1build1_amd64.deb ...
-Unpacking gperf (3.1-1build1) ...
-Selecting previously unselected package libtool.
-Preparing to unpack .../097-libtool_2.4.6-14_all.deb ...
-Unpacking libtool (2.4.6-14) ...
-Selecting previously unselected package libtool-bin.
-Preparing to unpack .../098-libtool-bin_2.4.6-14_amd64.deb ...
-Unpacking libtool-bin (2.4.6-14) ...
-Selecting previously unselected package python3-roman.
-Preparing to unpack .../099-python3-roman_2.0.0-3build1_all.deb ...
-Unpacking python3-roman (2.0.0-3build1) ...
-Selecting previously unselected package python3-docutils.
-Preparing to unpack .../100-python3-docutils_0.16+dfsg-2_all.deb ...
-Unpacking python3-docutils (0.16+dfsg-2) ...
-Selecting previously unselected package zlib1g-dev:amd64.
-Preparing to unpack .../101-zlib1g-dev_1%3a1.2.11.dfsg-2ubuntu1.5_amd64.deb ...
-Unpacking zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
-Setting up libkeyutils1:amd64 (1.6-6ubuntu1.1) ...
-Setting up libpsl5:amd64 (0.21.0-1ubuntu1) ...
-Setting up perl-modules-5.30 (5.30.0-9ubuntu0.5) ...
-Setting up mime-support (3.64ubuntu1) ...
-Setting up libmagic-mgc (1:5.38-4) ...
-Setting up libglib2.0-0:amd64 (2.64.6-1~ubuntu20.04.9) ...
-No schema files found: doing nothing.
-Setting up libbrotli1:amd64 (1.0.7-6ubuntu0.1) ...
-Setting up libsqlite3-0:amd64 (3.31.1-4ubuntu0.7) ...
-Setting up binutils-common:amd64 (2.34-6ubuntu1.11) ...
-Setting up libnghttp2-14:amd64 (1.40.0-1ubuntu0.3) ...
-Setting up libmagic1:amd64 (1:5.38-4) ...
-Setting up linux-libc-dev:amd64 (5.4.0-216.236) ...
-Setting up libctf-nobfd0:amd64 (2.34-6ubuntu1.11) ...
-Setting up gettext-base (0.19.8.1-10build1) ...
-Setting up file (1:5.38-4) ...
-Setting up libgomp1:amd64 (10.5.0-1ubuntu1~20.04) ...
-Setting up libldap-common (2.4.49+dfsg-2ubuntu1.10) ...
-Setting up gperf (3.1-1build1) ...
-Setting up libfakeroot:amd64 (1.24-1) ...
-Setting up libkrb5support0:amd64 (1.17-6ubuntu4.11) ...
-Setting up libsasl2-modules-db:amd64 (2.1.27+dfsg-2ubuntu0.1) ...
-Setting up tzdata (2025b-0ubuntu0.20.04.1) ...
-
-Current default time zone: 'Etc/UTC'
-Local time is now:      Sat Dec 19 23:29:20 UTC 2026.
-Universal Time is now:  Sat Dec 19 23:29:20 UTC 2026.
-Run 'dpkg-reconfigure tzdata' if you wish to change it.
-
-Setting up fakeroot (1.24-1) ...
-update-alternatives: using /usr/bin/fakeroot-sysv to provide /usr/bin/fakeroot (fakeroot) in auto mode
-update-alternatives: warning: skip creation of /usr/share/man/man1/fakeroot.1.gz because associated file /usr/share/man/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/man1/faked.1.gz because associated file /usr/share/man/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/es/man1/fakeroot.1.gz because associated file /usr/share/man/es/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/es/man1/faked.1.gz because associated file /usr/share/man/es/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/fr/man1/fakeroot.1.gz because associated file /usr/share/man/fr/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/fr/man1/faked.1.gz because associated file /usr/share/man/fr/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/sv/man1/fakeroot.1.gz because associated file /usr/share/man/sv/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
-update-alternatives: warning: skip creation of /usr/share/man/sv/man1/faked.1.gz because associated file /usr/share/man/sv/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
-Setting up autotools-dev (20180224.1) ...
-Setting up make (4.2.1-1.2) ...
-Setting up libmpfr6:amd64 (4.0.2-1) ...
-Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build1) ...
-Setting up libsigsegv2:amd64 (2.12-2) ...
-Setting up xz-utils (5.2.4-1ubuntu1.1) ...
-update-alternatives: using /usr/bin/xz to provide /usr/bin/lzma (lzma) in auto mode
-update-alternatives: warning: skip creation of /usr/share/man/man1/lzma.1.gz because associated file /usr/share/man/man1/xz.1.gz (of link group lzma) doesn't exist
+ciated file /usr/share/man/man1/xz.1.gz (of link group lzma) doesn't exist
 update-alternatives: warning: skip creation of /usr/share/man/man1/unlzma.1.gz because associated file /usr/share/man/man1/unxz.1.gz (of link group lzma) doesn't exist
 update-alternatives: warning: skip creation of /usr/share/man/man1/lzcat.1.gz because associated file /usr/share/man/man1/xzcat.1.gz (of link group lzma) doesn't exist
 update-alternatives: warning: skip creation of /usr/share/man/man1/lzmore.1.gz because associated file /usr/share/man/man1/xzmore.1.gz (of link group lzma) doesn't exist
@@ -298,9 +70,14 @@ Setting up python3-roman (2.0.0-3build1) ...
 Setting up perl (5.30.0-9ubuntu0.5) ...
 Setting up libcroco3:amd64 (0.6.13-1ubuntu0.1) ...
 Setting up libdpkg-perl (1.19.7ubuntu3.2) ...
+Setting up autoconf (2.69-11.1) ...
 Setting up zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
 Setting up cpp (4:9.3.0-1ubuntu2) ...
 Setting up libkrb5-26-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up automake (1:1.16.1-4ubuntu6) ...
+update-alternatives: using /usr/bin/automake-1.16 to provide /usr/bin/automake (automake) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/automake.1.gz because associated file /usr/share/man/man1/automake-1.16.1.gz (of link group automake) doesn't exist
+update-alternatives: warning: skip creation of /usr/share/man/man1/aclocal.1.gz because associated file /usr/share/man/man1/aclocal-1.16.1.gz (of link group automake) doesn't exist
 Setting up gcc-9 (9.4.0-1ubuntu1~20.04.2) ...
 Setting up gettext (0.19.8.1-10build1) ...
 Setting up libstdc++-9-dev:amd64 (9.4.0-1ubuntu1~20.04.2) ...
@@ -310,6 +87,7 @@ Setting up gcc (4:9.3.0-1ubuntu2) ...
 Setting up dpkg-dev (1.19.7ubuntu3.2) ...
 Setting up liberror-perl (0.17029-1) ...
 Setting up libgssapi3-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up pkg-config (0.29.1-0ubuntu4) ...
 Setting up g++-9 (9.4.0-1ubuntu1~20.04.2) ...
 Setting up g++ (4:9.3.0-1ubuntu2) ...
 update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode
@@ -344,14 +122,16 @@ Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
-+ which make gcc
++ which make gcc aclocal autoconf
 /usr/bin/make
 /usr/bin/gcc
+/usr/bin/aclocal
+/usr/bin/autoconf
 + echo '== 2 clone =='
 == 2 clone ==
 + git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
 Cloning into 'src'...
-Updating files:  21% (17372/81454)Updating files:  22% (17920/81454)Updating files:  23% (18735/81454)Updating files:  24% (19549/81454)Updating files:  25% (20364/81454)Updating files:  26% (21179/81454)Updating files:  27% (21993/81454)Updating files:  28% (22808/81454)Updating files:  29% (23622/81454)Updating files:  30% (24437/81454)Updating files:  31% (25251/81454)Updating files:  32% (26066/81454)Updating files:  33% (26880/81454)Updating files:  34% (27695/81454)Updating files:  35% (28509/81454)Updating files:  36% (29324/81454)Updating files:  37% (30138/81454)Updating files:  38% (30953/81454)Updating files:  39% (31768/81454)Updating files:  40% (32582/81454)Updating files:  41% (33397/81454)Updating files:  42% (34211/81454)Updating files:  43% (35026/81454)Updating files:  44% (35840/81454)Updating files:  45% (36655/81454)Updating files:  45% (36941/81454)Updating files:  46% (37469/81454)Updating files:  47% (38284/81454)Updating files:  48% (39098/81454)Updating files:  49% (39913/81454)Updating files:  50% (40727/81454)Updating files:  51% (41542/81454)Updating files:  52% (42357/81454)Updating files:  53% (43171/81454)Updating files:  54% (43986/81454)Updating files:  55% (44800/81454)Updating files:  56% (45615/81454)Updating files:  57% (46429/81454)Updating files:  58% (47244/81454)Updating files:  58% (47820/81454)Updating files:  59% (48058/81454)Updating files:  60% (48873/81454)Updating files:  61% (49687/81454)Updating files:  62% (50502/81454)Updating files:  63% (51317/81454)Updating files:  64% (52131/81454)Updating files:  65% (52946/81454)Updating files:  66% (53760/81454)Updating files:  67% (54575/81454)Updating files:  68% (55389/81454)Updating files:  69% (56204/81454)Updating files:  69% (56922/81454)Updating files:  70% (57018/81454)Updating files:  71% (57833/81454)Updating files:  72% (58647/81454)Updating files:  73% (59462/81454)Updating files:  74% (60276/81454)Updating files:  75% (61091/81454)Updating files:  76% (61906/81454)Updating files:  77% (62720/81454)Updating files:  78% (63535/81454)Updating files:  79% (64349/81454)Updating files:  80% (65164/81454)Updating files:  81% (65978/81454)Updating files:  82% (66793/81454)Updating files:  83% (67607/81454)Updating files:  84% (68422/81454)Updating files:  85% (69236/81454)Updating files:  86% (70051/81454)Updating files:  87% (70865/81454)Updating files:  87% (71535/81454)Updating files:  88% (71680/81454)Updating files:  89% (72495/81454)Updating files:  90% (73309/81454)Updating files:  91% (74124/81454)Updating files:  92% (74938/81454)Updating files:  93% (75753/81454)Updating files:  94% (76567/81454)Updating files:  95% (77382/81454)Updating files:  96% (78196/81454)Updating files:  97% (79011/81454)Updating files:  98% (79825/81454)Updating files:  98% (79895/81454)Updating files:  99% (80640/81454)Updating files: 100% (81454/81454)Updating files: 100% (81454/81454), done.
+Updating files:  39% (32415/81454)Updating files:  40% (32582/81454)Updating files:  41% (33397/81454)Updating files:  42% (34211/81454)Updating files:  43% (35026/81454)Updating files:  44% (35840/81454)Updating files:  45% (36655/81454)Updating files:  46% (37469/81454)Updating files:  47% (38284/81454)Updating files:  48% (39098/81454)Updating files:  49% (39913/81454)Updating files:  50% (40727/81454)Updating files:  51% (41542/81454)Updating files:  52% (42357/81454)Updating files:  53% (43171/81454)Updating files:  54% (43986/81454)Updating files:  55% (44800/81454)Updating files:  56% (45615/81454)Updating files:  57% (46429/81454)Updating files:  58% (47244/81454)Updating files:  59% (48058/81454)Updating files:  60% (48873/81454)Updating files:  61% (49687/81454)Updating files:  62% (50502/81454)Updating files:  62% (50964/81454)Updating files:  63% (51317/81454)Updating files:  64% (52131/81454)Updating files:  65% (52946/81454)Updating files:  66% (53760/81454)Updating files:  67% (54575/81454)Updating files:  68% (55389/81454)Updating files:  69% (56204/81454)Updating files:  70% (57018/81454)Updating files:  71% (57833/81454)Updating files:  72% (58647/81454)Updating files:  73% (59462/81454)Updating files:  74% (60276/81454)Updating files:  75% (61091/81454)Updating files:  76% (61906/81454)Updating files:  77% (62720/81454)Updating files:  78% (63535/81454)Updating files:  79% (64349/81454)Updating files:  80% (65164/81454)Updating files:  81% (65978/81454)Updating files:  82% (66793/81454)Updating files:  83% (67607/81454)Updating files:  84% (68422/81454)Updating files:  85% (69236/81454)Updating files:  86% (70051/81454)Updating files:  87% (70865/81454)Updating files:  87% (71255/81454)Updating files:  88% (71680/81454)Updating files:  89% (72495/81454)Updating files:  90% (73309/81454)Updating files:  91% (74124/81454)Updating files:  92% (74938/81454)Updating files:  93% (75753/81454)Updating files:  94% (76567/81454)Updating files:  95% (77382/81454)Updating files:  96% (78196/81454)Updating files:  97% (79011/81454)Updating files:  98% (79825/81454)Updating files:  99% (80640/81454)Updating files: 100% (81454/81454)Updating files: 100% (81454/81454), done.
 + echo '== 3 toolchain =='
 == 3 toolchain ==
 + cd src/toolchain-mipsel
@@ -359,8 +139,8 @@ Updating files:  21% (17372/81454)Updating files:  22% (17920/81454)Updating f
 Download toolchain: mipsel-linux-uclibc.tar.xz
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100 13.2M  100 13.2M    0     0  51.2M      0 --:--:-- --:--:-- --:--:-- 51.2M
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 13.2M  100 13.2M    0     0  65.0M      0 --:--:-- --:--:-- --:--:-- 65.0M
 + cd /__w/padavan-newifi-d2-build/padavan-newifi-d2-build
 + echo '== 4 build =='
 == 4 build ==
@@ -368,69 +148,111 @@ Download toolchain: mipsel-linux-uclibc.tar.xz
 + fakeroot ./build_firmware_ci NEWIFI
 ======================= BUILD_CI NEWIFI =======================
 ====================================================================================================
-g++ -O2 -Wall -c ../../Common/FileStreams.cpp
-g++ -O2 -Wall -c ../../Common/StreamUtils.cpp
+checking for suffix of executables... 
+checking whether we are cross compiling... 
+====================================================================================================
+  CC      arch/mips/ralink/of.o
+  CC      arch/mips/ralink/reset.o
+====================================================================================================
+  CC      mm/vmacache.o
+  CC      mm/interval_tree.o
+====================================================================================================
+  CC      block/blk-sysfs.o
+  CC [M]  crypto/des_generic.o
+====================================================================================================
+  CC [M]  fs/fat/misc.o
+  CC      kernel/membarrier.o
+====================================================================================================
+  CC      lib/debug_info.o
+  CC      drivers/clk/clk-gate.o
+====================================================================================================
+  CC      fs/nfs/nfs3xdr.o
+  CC      lib/string.o
+====================================================================================================
+  CC      net/ipv4/tcp.o
+  CC      fs/proc/namespaces.o
+====================================================================================================
+ ^
+  CC      arch/mips/math-emu/sp_fdp.o
+====================================================================================================
+  CC      net/ipv4/inet_lro.o
+  CC [M]  drivers/net/wireless/mediatek/mt76x3_ap/../mt76x3/ap/ap_wds.o
+====================================================================================================
+  CC      drivers/nvram/nvram_linux.o
+  CC      net/ipv6/syncookies.o
+====================================================================================================
+  CC      drivers/pci/setup-res.o
+  CC      net/ipv6/tcpv6_offload.o
+====================================================================================================
+  CC      net/sched/sch_fifo.o
+  CC [M]  drivers/net/wireless/mediatek/mt76x3_ap/../mt76x3/common/ee_flash.o
+====================================================================================================
+  CC      net/wireguard/peer.o
+  CC      net/netfilter/xt_cluster.o
+====================================================================================================
+  CC [M]  net/netfilter/nf_conntrack_h323_asn1.o
+  CC [M]  net/netfilter/nf_conntrack_irc.o
 ====================================================================================================
 Build script is exited
-../../../Common/MyString.h:417:7: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
-  417 |       return -1;
-      |       ^~~~~~
-g++ -O2 -Wall -c ../../../Common/StringToInt.cpp
-g++ -O2 -Wall -c ../../../Common/MyVector.cpp
-gcc -O2 -Wall -c ../../../../C/7zCrc.c
-gcc -O2 -Wall -c ../../../../C/Alloc.c
-gcc -O2 -Wall -c ../../../../C/Bra86.c
-gcc -O2 -Wall -c ../../../../C/LzFind.c
-gcc -O2 -Wall -c ../../../../C/LzmaDec.c
-gcc -O2 -Wall -c ../../../../C/LzmaEnc.c
-../../../../C/LzmaEnc.c: In function 'LzmaEnc_Alloc':
-../../../../C/LzmaEnc.c:1922:8: warning: variable 'btMode' set but not used [-Wunused-but-set-variable]
- 1922 |   Bool btMode;
-      |        ^~~~~~
-gcc -O2 -Wall -c ../../../../C/LzmaUtil/Lzma86Dec.c
-gcc -O2 -Wall -c ../../../../C/LzmaUtil/Lzma86Enc.c
-g++ -O2 -Wall -o lzma  LzmaAlone.o LzmaBench.o LzmaBenchCon.o LzmaDecoder.o LzmaEncoder.o InBuffer.o OutBuffer.o FileStreams.o StreamUtils.o C_FileIO.o CommandLineParser.o CRC.o IntToString.o MyString.o StringConvert.o StringToInt.o MyVector.o 7zCrc.o Alloc.o Bra86.o LzFind.o LzmaDec.o LzmaEnc.o Lzma86Dec.o Lzma86Enc.o  -lm 
-make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/lzma/lzma-4.65/CPP/7zip/Compress/LZMA_Alone'
-make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/lzma'
-make -C mksquashfs_xz
-make[2]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/mksquashfs_xz'
-( if [ -f ./config_xz_done ]; then \
-	echo "the same configuration"; \
-else \
-	make configure_xz && touch config_xz_done; \
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/inffast.o inffast.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/inflate.o inflate.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/inftrees.o inftrees.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/trees.o trees.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/zutil.o zutil.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/compress.o compress.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/uncompr.o uncompr.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/gzclose.o gzclose.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/gzlib.o gzlib.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/gzread.o gzread.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN  -DPIC -c -o objs/gzwrite.o gzwrite.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -I. -D_FILE_OFFSET_BITS=64 -c -o example64.o test/example.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -I. -D_FILE_OFFSET_BITS=64 -c -o minigzip64.o test/minigzip.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-ar rc libz.a adler32.o crc32.o deflate.o infback.o inffast.o inflate.o inftrees.o trees.o zutil.o compress.o uncompr.o gzclose.o gzlib.o gzread.o gzwrite.o 
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o example example.o -L. libz.a
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o minigzip minigzip.o -L. libz.a
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o minigzip64 minigzip64.o -L. libz.a
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -shared -Wl,-soname,libz.so.1,--version-script,zlib.map -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o libz.so.1.2.11 adler32.lo crc32.lo deflate.lo infback.lo inffast.lo inflate.lo inftrees.lo trees.lo zutil.lo compress.lo uncompr.lo gzclose.lo gzlib.lo gzread.lo gzwrite.lo  -lc -L/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib -Wl,--gc-sections
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o example64 example64.o -L. libz.a
+rm -f libz.so libz.so.1
+ln -s libz.so.1.2.11 libz.so
+ln -s libz.so.1.2.11 libz.so.1
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o examplesh example.o -L. libz.so.1.2.11
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o minigzipsh minigzip.o -L. libz.so.1.2.11
+make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz/zlib-1.2.11'
+make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz'
+make[2]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz'
+make -C zlib-1.2.11 install DESTDIR=""
+make[3]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz/zlib-1.2.11'
+rm -f /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/libz.a
+cp libz.a /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib
+chmod 644 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/libz.a
+cp libz.so.1.2.11 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib
+chmod 755 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/libz.so.1.2.11
+rm -f /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/share/man/man3/zlib.3
+cp zlib.3 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/share/man/man3
+chmod 644 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/share/man/man3/zlib.3
+rm -f /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/pkgconfig/zlib.pc
+cp zlib.pc /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/pkgconfig
+chmod 644 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/pkgconfig/zlib.pc
+rm -f /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include/zlib.h /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include/zconf.h
+cp zlib.h zconf.h /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include
+chmod 644 /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include/zlib.h /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include/zconf.h
+make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz/zlib-1.2.11'
+make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libz'
+make[2]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libncurses'
+( if [ ! -f ncurses-6.2.zip ]; then \
+	wget -t5 --timeout=20 --no-check-certificate -O ncurses-6.2.zip https://github.com/mirror/ncurses/archive/v6.2.zip; \
 fi )
-make[3]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/mksquashfs_xz'
-( cd xz-5.2.4 ; \
-./autogen.sh ; \
-./configure \
-	--disable-shared \
-	--disable-werror \
-	--disable-xz \
-	--disable-xzdec \
-	--disable-lzmadec \
-	--disable-lzmainfo \
-	CFLAGS="-std=c99" ; \
-)
-+ autopoint -f
-/usr/bin/autopoint: 311: autom4te: not found
-+ libtoolize -c -f
-libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, 'build-aux'.
-libtoolize: copying file 'build-aux/ltmain.sh'
-libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
-libtoolize: copying file 'm4/libtool.m4'
-libtoolize: copying file 'm4/ltoptions.m4'
-libtoolize: copying file 'm4/ltsugar.m4'
-libtoolize: copying file 'm4/ltversion.m4'
-libtoolize: copying file 'm4/lt~obsolete.m4'
-+ aclocal -I m4
-./autogen.sh: 19: aclocal: not found
-configure: error: cannot find required auxiliary files: compile missing
-make[3]: *** [Makefile:14: configure_xz] Error 1
-make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/mksquashfs_xz'
-make[2]: *** [Makefile:7: config_xz] Error 2
-make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools/mksquashfs_xz'
-make[1]: *** [Makefile:29: all] Error 2
-make[1]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/tools'
-make: *** [Makefile:171: tools] Error 2
+( if [ ! -d ncurses-6.2 ]; then \
+	unzip -qq ncurses-6.2.zip ; \
+	patch -p1 -d ncurses-6.2 < ncurses-6.2.patch ; \
+fi )
+/bin/sh: 2: unzip: not found
+patch: **** Can't change to directory ncurses-6.2 : No such file or directory
+make[2]: *** [Makefile:13: extract_test] Error 2
+make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs/libncurses'
+make[1]: *** [Makefile:224: all] Error 2
+make[1]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/libs'
+make: *** [Makefile:196: libs_only] Error 2
 + exit 13
 SCRIPT_EXIT=13
