@@ -1,9 +1,12 @@
-# trigger: 2
 name: build-newifi
 
 on:
   push:
   workflow_dispatch:
+
+defaults:
+  run:
+    shell: bash
 
 jobs:
   build:
@@ -11,48 +14,58 @@ jobs:
     container: ubuntu:20.04
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
     steps:
-      - name: Install deps
+      - name: run build with logging
         run: |
+          cat > /tmp/run.sh <<'SH'
+          set -x
           export DEBIAN_FRONTEND=noninteractive
+          echo "== 1 apt =="
           apt-get update
           apt-get install -y --no-install-recommends git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file
-
-      - name: Clone padavan-4.4 source
-        run: |
+          echo "== 2 clone =="
           git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
-          cd src && git log --oneline -1
+          echo "== 3 toolchain =="
+          cd src/toolchain-mipsel && sh dl_toolchain.sh && cd ../..
+          echo "== 4 build =="
+          cd src/trunk && fakeroot ./build_firmware_ci NEWIFI
+          echo "== 5 images =="
+          ls -lh images/
+          md5sum images/*.trx
+          SH
+          bash /tmp/run.sh 2>&1 | tee /tmp/ci.log
+          echo "exit=$?" >> /tmp/ci.log
 
-      - name: Download toolchain
+      - name: upload trx if any
+        if: always()
         run: |
-          cd src/toolchain-mipsel
-          sh dl_toolchain.sh
+          ls -l src/trunk/images/ 2>/dev/null || true
 
-      - name: Build NEWIFI
+      - name: upload log to repo
+        if: always()
         run: |
-          cd src/trunk
-          fakeroot ./build_firmware_ci NEWIFI
-
-      - name: Show artifacts
-        run: |
-          ls -lh src/trunk/images/
-          md5sum src/trunk/images/*.trx
-
-      - name: Publish release
-        run: |
-          cd src/trunk/images
-          TAG=build-${{ github.run_number }}
-          curl -sS -X POST \
-            -H "Authorization: token $GITHUB_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -d "{\"tag_name\":\"$TAG\",\"name\":\"NEWIFI-D2 $TAG\",\"body\":\"Padavan 4.4 kernel 4.4.198 for Newifi D2 (NEWIFI board)\"}" \
-            https://api.github.com/repos/${{ github.repository }}/releases -o rel.json
-          head -c 500 rel.json; echo
-          UPLOAD=$(python3 -c "import json;print(json.load(open('rel.json'))['upload_url'].split('{')[0])")
-          for f in *.trx; do
-            echo "uploading $f"
-            curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$f" "$UPLOAD?name=$f" -o up.json
-            head -c 300 up.json; echo
-          done
-          md5sum *.trx > md5sum.txt
-          curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @md5sum.txt "$UPLOAD?name=md5sum.txt" -o /dev/null
+          tail -c 40000 /tmp/ci.log > /tmp/ci_tail.log || true
+          [ -f src/trunk/build.log ] && tail -c 20000 src/trunk/build.log >> /tmp/ci_tail.log || true
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          repo = os.environ['REPO']; token = os.environ['GITHUB_TOKEN']
+          path = 'logs/ci.log'
+          url = f'https://api.github.com/repos/{repo}/contents/{path}'
+          def api(u, data=None, method='GET'):
+              req = urllib.request.Request(u, data=data, method=method)
+              req.add_header('Authorization', 'token ' + token)
+              req.add_header('Accept', 'application/vnd.github+json')
+              try:
+                  return json.load(urllib.request.urlopen(req, timeout=60))
+              except Exception as e:
+                  print('ERR', u, e); return None
+          content = base64.b64encode(open('/tmp/ci_tail.log','rb').read()).decode()
+          sha = None
+          cur = api(url + '?ref=main')
+          if cur: sha = cur.get('sha')
+          body = {'message': 'ci log', 'content': content, 'branch': 'main'}
+          if sha: body['sha'] = sha
+          r = api(url, json.dumps(body).encode(), 'PUT')
+          print('commit ok' if r else 'commit failed')
+          PY
