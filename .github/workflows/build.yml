@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 defaults:
   run:
     shell: bash
@@ -16,38 +19,35 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
     steps:
-      - name: run build with logging
+      - name: build
         run: |
           cat > /tmp/run.sh <<'SH'
           set -x
           export DEBIAN_FRONTEND=noninteractive
           echo "== 1 apt =="
-          apt-get update
-          apt-get install -y --no-install-recommends git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file
+          apt-get update || true
+          apt-get install -y --no-install-recommends git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file || true
           echo "== 2 clone =="
-          git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
+          git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src || exit 11
           echo "== 3 toolchain =="
-          cd src/toolchain-mipsel && sh dl_toolchain.sh && cd ../..
+          cd src/toolchain-mipsel && sh dl_toolchain.sh || exit 12
+          cd /github/workspace 2>/dev/null || cd "$GITHUB_WORKSPACE"
           echo "== 4 build =="
-          cd src/trunk && fakeroot ./build_firmware_ci NEWIFI
+          cd src/trunk && fakeroot ./build_firmware_ci NEWIFI || exit 13
           echo "== 5 images =="
           ls -lh images/
           md5sum images/*.trx
           SH
-          bash /tmp/run.sh 2>&1 | tee /tmp/ci.log
-          echo "exit=$?" >> /tmp/ci.log
-
-      - name: upload trx if any
-        if: always()
-        run: |
-          ls -l src/trunk/images/ 2>/dev/null || true
+          bash /tmp/run.sh > /tmp/ci.log 2>&1 || echo "SCRIPT_EXIT=$?" >> /tmp/ci.log
+          tail -n 30 /tmp/ci.log || true
+          grep -n -m 8 -E "(error|Error|错误|exit [0-9]+|No such|not found)" /tmp/ci.log | sed 's/^/::error::/' || true
 
       - name: upload log to repo
         if: always()
         run: |
-          tail -c 40000 /tmp/ci.log > /tmp/ci_tail.log || true
-          [ -f src/trunk/build.log ] && tail -c 20000 src/trunk/build.log >> /tmp/ci_tail.log || true
-          python3 - <<'PY'
+          tail -c 30000 /tmp/ci.log > /tmp/ci_tail.log || true
+          ls -l /tmp/ci_tail.log || true
+          python3 - <<'PY' || true
           import base64, json, os, urllib.request
           repo = os.environ['REPO']; token = os.environ['GITHUB_TOKEN']
           path = 'logs/ci.log'
