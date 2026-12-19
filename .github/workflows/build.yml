@@ -1,3 +1,4 @@
+# trigger: 2
 name: build-newifi
 
 on:
@@ -46,7 +47,7 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             -d "{\"tag_name\":\"$TAG\",\"name\":\"NEWIFI-D2 $TAG\",\"body\":\"Padavan 4.4 kernel 4.4.198 for Newifi D2 (NEWIFI board)\"}" \
             https://api.github.com/repos/${{ github.repository }}/releases -o rel.json
-          cat rel.json | head -c 500
+          head -c 500 rel.json; echo
           UPLOAD=$(python3 -c "import json;print(json.load(open('rel.json'))['upload_url'].split('{')[0])")
           for f in *.trx; do
             echo "uploading $f"
