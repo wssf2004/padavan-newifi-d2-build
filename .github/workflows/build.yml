@@ -38,6 +38,18 @@ jobs:
           echo "== 5 images =="
           ls -lh images/
           md5sum images/*.trx
+          echo "== 6 publish release =="
+          TAG=build-$GITHUB_RUN_NUMBER
+          REL=$(curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -d "{\"tag_name\":\"$TAG\",\"name\":\"NEWIFI-D2 $TAG\"}" "https://api.github.com/repos/$REPO/releases")
+          echo "$REL" | head -c 400; echo
+          UP=$(printf '%s' "$REL" | python3 -c "import sys,json;print(json.load(sys.stdin).get('upload_url','').split('{')[0])")
+          echo "UPLOAD_URL=$UP"
+          cd images
+          for f in *.trx; do
+            curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$f" "$UP?name=$f" | head -c 200; echo
+          done
+          md5sum *.trx > md5sum.txt
+          curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @md5sum.txt "$UP?name=md5sum.txt" | head -c 200; echo
           SH
           bash /tmp/run.sh > /tmp/ci.log 2>&1 || echo "SCRIPT_EXIT=$?" >> /tmp/ci.log
           tail -n 30 /tmp/ci.log || true
