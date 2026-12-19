@@ -1,4 +1,4 @@
-o unpack .../041-gcc-9-base_9.4.0-1ubuntu1~20.04.2_amd64.deb ...
+deb ...
 Unpacking gcc-9-base:amd64 (9.4.0-1ubuntu1~20.04.2) ...
 Selecting previously unselected package libisl22:amd64.
 Preparing to unpack .../042-libisl22_0.22.1-1_amd64.deb ...
@@ -205,8 +205,8 @@ Setting up libsasl2-modules-db:amd64 (2.1.27+dfsg-2ubuntu0.1) ...
 Setting up tzdata (2025b-0ubuntu0.20.04.1) ...
 
 Current default time zone: 'Etc/UTC'
-Local time is now:      Sat Dec 19 23:29:02 UTC 2026.
-Universal Time is now:  Sat Dec 19 23:29:02 UTC 2026.
+Local time is now:      Sat Dec 19 23:29:20 UTC 2026.
+Universal Time is now:  Sat Dec 19 23:29:20 UTC 2026.
 Run 'dpkg-reconfigure tzdata' if you wish to change it.
 
 Setting up fakeroot (1.24-1) ...
@@ -351,7 +351,7 @@ done.
 == 2 clone ==
 + git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
 Cloning into 'src'...
-Updating files:  20% (16480/81454)Updating files:  21% (17106/81454)Updating files:  22% (17920/81454)Updating files:  23% (18735/81454)Updating files:  24% (19549/81454)Updating files:  25% (20364/81454)Updating files:  26% (21179/81454)Updating files:  27% (21993/81454)Updating files:  28% (22808/81454)Updating files:  29% (23622/81454)Updating files:  30% (24437/81454)Updating files:  31% (25251/81454)Updating files:  32% (26066/81454)Updating files:  33% (26880/81454)Updating files:  34% (27695/81454)Updating files:  35% (28509/81454)Updating files:  36% (29324/81454)Updating files:  37% (30138/81454)Updating files:  38% (30953/81454)Updating files:  39% (31768/81454)Updating files:  40% (32582/81454)Updating files:  41% (33397/81454)Updating files:  42% (34211/81454)Updating files:  42% (34815/81454)Updating files:  43% (35026/81454)Updating files:  44% (35840/81454)Updating files:  45% (36655/81454)Updating files:  46% (37469/81454)Updating files:  47% (38284/81454)Updating files:  48% (39098/81454)Updating files:  49% (39913/81454)Updating files:  50% (40727/81454)Updating files:  51% (41542/81454)Updating files:  52% (42357/81454)Updating files:  53% (43171/81454)Updating files:  54% (43986/81454)Updating files:  55% (44800/81454)Updating files:  56% (45615/81454)Updating files:  57% (46429/81454)Updating files:  57% (46628/81454)Updating files:  58% (47244/81454)Updating files:  59% (48058/81454)Updating files:  60% (48873/81454)Updating files:  61% (49687/81454)Updating files:  62% (50502/81454)Updating files:  63% (51317/81454)Updating files:  64% (52131/81454)Updating files:  65% (52946/81454)Updating files:  66% (53760/81454)Updating files:  67% (54575/81454)Updating files:  67% (55305/81454)Updating files:  68% (55389/81454)Updating files:  69% (56204/81454)Updating files:  70% (57018/81454)Updating files:  71% (57833/81454)Updating files:  72% (58647/81454)Updating files:  73% (59462/81454)Updating files:  74% (60276/81454)Updating files:  75% (61091/81454)Updating files:  76% (61906/81454)Updating files:  77% (62720/81454)Updating files:  78% (63535/81454)Updating files:  79% (64349/81454)Updating files:  80% (65164/81454)Updating files:  81% (65978/81454)Updating files:  82% (66793/81454)Updating files:  83% (67607/81454)Updating files:  84% (68422/81454)Updating files:  85% (69236/81454)Updating files:  85% (69292/81454)Updating files:  86% (70051/81454)Updating files:  87% (70865/81454)Updating files:  88% (71680/81454)Updating files:  89% (72495/81454)Updating files:  90% (73309/81454)Updating files:  91% (74124/81454)Updating files:  92% (74938/81454)Updating files:  93% (75753/81454)Updating files:  94% (76567/81454)Updating files:  95% (77382/81454)Updating files:  96% (78196/81454)Updating files:  97% (79011/81454)Updating files:  97% (79823/81454)Updating files:  98% (79825/81454)Updating files:  99% (80640/81454)Updating files: 100% (81454/81454)Updating files: 100% (81454/81454), done.
+Updating files:  21% (17372/81454)Updating files:  22% (17920/81454)Updating files:  23% (18735/81454)Updating files:  24% (19549/81454)Updating files:  25% (20364/81454)Updating files:  26% (21179/81454)Updating files:  27% (21993/81454)Updating files:  28% (22808/81454)Updating files:  29% (23622/81454)Updating files:  30% (24437/81454)Updating files:  31% (25251/81454)Updating files:  32% (26066/81454)Updating files:  33% (26880/81454)Updating files:  34% (27695/81454)Updating files:  35% (28509/81454)Updating files:  36% (29324/81454)Updating files:  37% (30138/81454)Updating files:  38% (30953/81454)Updating files:  39% (31768/81454)Updating files:  40% (32582/81454)Updating files:  41% (33397/81454)Updating files:  42% (34211/81454)Updating files:  43% (35026/81454)Updating files:  44% (35840/81454)Updating files:  45% (36655/81454)Updating files:  45% (36941/81454)Updating files:  46% (37469/81454)Updating files:  47% (38284/81454)Updating files:  48% (39098/81454)Updating files:  49% (39913/81454)Updating files:  50% (40727/81454)Updating files:  51% (41542/81454)Updating files:  52% (42357/81454)Updating files:  53% (43171/81454)Updating files:  54% (43986/81454)Updating files:  55% (44800/81454)Updating files:  56% (45615/81454)Updating files:  57% (46429/81454)Updating files:  58% (47244/81454)Updating files:  58% (47820/81454)Updating files:  59% (48058/81454)Updating files:  60% (48873/81454)Updating files:  61% (49687/81454)Updating files:  62% (50502/81454)Updating files:  63% (51317/81454)Updating files:  64% (52131/81454)Updating files:  65% (52946/81454)Updating files:  66% (53760/81454)Updating files:  67% (54575/81454)Updating files:  68% (55389/81454)Updating files:  69% (56204/81454)Updating files:  69% (56922/81454)Updating files:  70% (57018/81454)Updating files:  71% (57833/81454)Updating files:  72% (58647/81454)Updating files:  73% (59462/81454)Updating files:  74% (60276/81454)Updating files:  75% (61091/81454)Updating files:  76% (61906/81454)Updating files:  77% (62720/81454)Updating files:  78% (63535/81454)Updating files:  79% (64349/81454)Updating files:  80% (65164/81454)Updating files:  81% (65978/81454)Updating files:  82% (66793/81454)Updating files:  83% (67607/81454)Updating files:  84% (68422/81454)Updating files:  85% (69236/81454)Updating files:  86% (70051/81454)Updating files:  87% (70865/81454)Updating files:  87% (71535/81454)Updating files:  88% (71680/81454)Updating files:  89% (72495/81454)Updating files:  90% (73309/81454)Updating files:  91% (74124/81454)Updating files:  92% (74938/81454)Updating files:  93% (75753/81454)Updating files:  94% (76567/81454)Updating files:  95% (77382/81454)Updating files:  96% (78196/81454)Updating files:  97% (79011/81454)Updating files:  98% (79825/81454)Updating files:  98% (79895/81454)Updating files:  99% (80640/81454)Updating files: 100% (81454/81454)Updating files: 100% (81454/81454), done.
 + echo '== 3 toolchain =='
 == 3 toolchain ==
 + cd src/toolchain-mipsel
@@ -359,8 +359,8 @@ Updating files:  20% (16480/81454)Updating files:  21% (17106/81454)Updating f
 Download toolchain: mipsel-linux-uclibc.tar.xz
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100 13.2M  100 13.2M    0     0  23.6M      0 --:--:-- --:--:-- --:--:-- 23.6M
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 13.2M  100 13.2M    0     0  51.2M      0 --:--:-- --:--:-- --:--:-- 51.2M
 + cd /__w/padavan-newifi-d2-build/padavan-newifi-d2-build
 + echo '== 4 build =='
 == 4 build ==
@@ -368,15 +368,15 @@ Download toolchain: mipsel-linux-uclibc.tar.xz
 + fakeroot ./build_firmware_ci NEWIFI
 ======================= BUILD_CI NEWIFI =======================
 ====================================================================================================
-gcc -Wall -Wextra -O3   -c -o elfrw_ehdr.o elfrw_ehdr.c
-gcc -Wall -Wextra -O3   -c -o elfrw_phdr.o elfrw_phdr.c
+g++ -O2 -Wall -c ../../Common/FileStreams.cpp
+g++ -O2 -Wall -c ../../Common/StreamUtils.cpp
 ====================================================================================================
 Build script is exited
-  414 |     for (int i = 0; i < _length; i++)
-      |     ^~~
 ../../../Common/MyString.h:417:7: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
   417 |       return -1;
       |       ^~~~~~
+g++ -O2 -Wall -c ../../../Common/StringToInt.cpp
+g++ -O2 -Wall -c ../../../Common/MyVector.cpp
 gcc -O2 -Wall -c ../../../../C/7zCrc.c
 gcc -O2 -Wall -c ../../../../C/Alloc.c
 gcc -O2 -Wall -c ../../../../C/Bra86.c
