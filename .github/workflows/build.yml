@@ -26,8 +26,8 @@ jobs:
           export DEBIAN_FRONTEND=noninteractive
           echo "== 1 apt =="
           apt-get update || true
-          apt-get install -y --no-install-recommends build-essential bison flex git curl ca-certificates xz-utils bc fakeroot libtool libtool-bin gperf python3-docutils autopoint gettext file zlib1g-dev autoconf automake pkg-config m4 patch || true
-          which make gcc aclocal autoconf || exit 10
+          apt-get install -y --no-install-recommends build-essential bison flex git curl ca-certificates xz-utils bc fakeroot libtool libtool-bin gperf python3-docutils autopoint gettext file zlib1g-dev autoconf automake pkg-config m4 patch unzip zip perl || true
+          which make gcc aclocal autoconf unzip || exit 10
           echo "== 2 clone =="
           git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src || exit 11
           echo "== 3 toolchain =="
@@ -53,17 +53,16 @@ jobs:
           SH
           bash /tmp/run.sh > /tmp/ci.log 2>&1 || echo "SCRIPT_EXIT=$?" >> /tmp/ci.log
           tail -n 30 /tmp/ci.log || true
-          grep -n -m 8 -E "(error:|Error |错误|exit [0-9]+|No such file|command not found)" /tmp/ci.log | sed 's/^/::error::/' || true
+          grep -n -m 8 -E "(error:|Error |错误|exit [0-9]+|No such file|command not found|not found)" /tmp/ci.log | sed 's/^/::error::/' || true
 
       - name: upload log to repo
         if: always()
         run: |
           tail -c 30000 /tmp/ci.log > /tmp/ci_tail.log || true
+          cp /tmp/ci_tail.log "/tmp/ci-$GITHUB_RUN_NUMBER.log" || true
           python3 - <<'PY' || true
           import base64, json, os, urllib.request
-          repo = os.environ['REPO']; token = os.environ['GITHUB_TOKEN']
-          path = 'logs/ci.log'
-          url = f'https://api.github.com/repos/{repo}/contents/{path}'
+          repo = os.environ['REPO']; token = os.environ['GITHUB_TOKEN']; rn = os.environ.get('GITHUB_RUN_NUMBER','0')
           def api(u, data=None, method='GET'):
               req = urllib.request.Request(u, data=data, method=method)
               req.add_header('Authorization', 'token ' + token)
@@ -72,12 +71,16 @@ jobs:
                   return json.load(urllib.request.urlopen(req, timeout=60))
               except Exception as e:
                   print('ERR', u, e); return None
-          content = base64.b64encode(open('/tmp/ci_tail.log','rb').read()).decode()
-          sha = None
-          cur = api(url + '?ref=main')
-          if cur: sha = cur.get('sha')
-          body = {'message': 'ci log', 'content': content, 'branch': 'main'}
-          if sha: body['sha'] = sha
-          r = api(url, json.dumps(body).encode(), 'PUT')
-          print('commit ok' if r else 'commit failed')
+          def put(path, src):
+              url = f'https://api.github.com/repos/{repo}/contents/{path}'
+              content = base64.b64encode(open(src,'rb').read()).decode()
+              sha = None
+              cur = api(url + '?ref=main')
+              if cur and isinstance(cur, dict): sha = cur.get('sha')
+              body = {'message': 'ci log', 'content': content, 'branch': 'main'}
+              if sha: body['sha'] = sha
+              r = api(url, json.dumps(body).encode(), 'PUT')
+              print(path, 'ok' if r else 'failed')
+          put('logs/ci.log', '/tmp/ci_tail.log')
+          put(f'logs/ci-{rn}.log', f'/tmp/ci-{rn}.log')
           PY
