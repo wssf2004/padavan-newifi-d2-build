@@ -1,0 +1,57 @@
+name: build-newifi
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    container: ubuntu:20.04
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Install deps
+        run: |
+          export DEBIAN_FRONTEND=noninteractive
+          apt-get update
+          apt-get install -y --no-install-recommends git curl ca-certificates xz-utils bc fakeroot libtool-bin gperf python3-docutils autopoint gettext file
+
+      - name: Clone padavan-4.4 source
+        run: |
+          git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
+          cd src && git log --oneline -1
+
+      - name: Download toolchain
+        run: |
+          cd src/toolchain-mipsel
+          sh dl_toolchain.sh
+
+      - name: Build NEWIFI
+        run: |
+          cd src/trunk
+          fakeroot ./build_firmware_ci NEWIFI
+
+      - name: Show artifacts
+        run: |
+          ls -lh src/trunk/images/
+          md5sum src/trunk/images/*.trx
+
+      - name: Publish release
+        run: |
+          cd src/trunk/images
+          TAG=build-${{ github.run_number }}
+          curl -sS -X POST \
+            -H "Authorization: token $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -d "{\"tag_name\":\"$TAG\",\"name\":\"NEWIFI-D2 $TAG\",\"body\":\"Padavan 4.4 kernel 4.4.198 for Newifi D2 (NEWIFI board)\"}" \
+            https://api.github.com/repos/${{ github.repository }}/releases -o rel.json
+          cat rel.json | head -c 500
+          UPLOAD=$(python3 -c "import json;print(json.load(open('rel.json'))['upload_url'].split('{')[0])")
+          for f in *.trx; do
+            echo "uploading $f"
+            curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$f" "$UPLOAD?name=$f" -o up.json
+            head -c 300 up.json; echo
+          done
+          md5sum *.trx > md5sum.txt
+          curl -sS -X POST -H "Authorization: token $GITHUB_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @md5sum.txt "$UPLOAD?name=md5sum.txt" -o /dev/null
