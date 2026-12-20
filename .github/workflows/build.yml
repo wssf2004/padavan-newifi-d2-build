@@ -26,8 +26,8 @@ jobs:
           export DEBIAN_FRONTEND=noninteractive
           echo "== 1 apt =="
           apt-get update || true
-          apt-get install -y --no-install-recommends build-essential cmake bison flex git curl ca-certificates xz-utils bc fakeroot libtool libtool-bin libltdl-dev gperf python3-docutils autopoint gettext file zlib1g-dev autoconf automake pkg-config m4 patch unzip zip perl texinfo libssl-dev libusb-1.0-0-dev libreadline-dev gawk cpio rsync pax vim-common dos2unix squashfs-tools || true
-          which make gcc aclocal autoconf unzip cmake libtoolize gawk || exit 10
+          apt-get install -y --no-install-recommends build-essential cmake bison flex git curl ca-certificates xz-utils bc fakeroot libtool libtool-bin libltdl-dev gperf python3-docutils autopoint gettext file zlib1g-dev autoconf automake pkg-config m4 patch unzip zip perl texinfo libssl-dev libusb-1.0-0-dev libreadline-dev gawk cpio rsync pax vim-common dos2unix squashfs-tools kmod u-boot-tools device-tree-compiler || true
+          which make gcc aclocal autoconf unzip cmake libtoolize gawk depmod || exit 10
           echo "== 2 clone =="
           git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src || exit 11
           echo "== 3 toolchain =="
