@@ -1,222 +1,199 @@
-
-Setting up docutils-common (0.16+dfsg-2) ...
-Processing triggers for sgml-base (1.29.1) ...
-Setting up python3-docutils (0.16+dfsg-2) ...
-update-alternatives: using /usr/share/docutils/scripts/python3/rst-buildhtml to provide /usr/bin/rst-buildhtml (rst-buildhtml) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2html to provide /usr/bin/rst2html (rst2html) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2html4 to provide /usr/bin/rst2html4 (rst2html4) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2html5 to provide /usr/bin/rst2html5 (rst2html5) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2latex to provide /usr/bin/rst2latex (rst2latex) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2man to provide /usr/bin/rst2man (rst2man) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2odt to provide /usr/bin/rst2odt (rst2odt) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2odt_prepstyles to provide /usr/bin/rst2odt_prepstyles (rst2odt_prepstyles) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2pseudoxml to provide /usr/bin/rst2pseudoxml (rst2pseudoxml) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2s5 to provide /usr/bin/rst2s5 (rst2s5) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2xetex to provide /usr/bin/rst2xetex (rst2xetex) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rst2xml to provide /usr/bin/rst2xml (rst2xml) in auto mode
-update-alternatives: using /usr/share/docutils/scripts/python3/rstpep2html to provide /usr/bin/rstpep2html (rstpep2html) in auto mode
-Processing triggers for ca-certificates (20240203~20.04.1) ...
-Updating certificates in /etc/ssl/certs...
-0 added, 0 removed; done.
-Running hooks in /etc/ca-certificates/update.d...
-done.
-+ which make gcc aclocal autoconf unzip cmake
-/usr/bin/make
-/usr/bin/gcc
-/usr/bin/aclocal
-/usr/bin/autoconf
-/usr/bin/unzip
-/usr/bin/cmake
-+ echo '== 2 clone =='
-== 2 clone ==
-+ git clone --depth 1 https://github.com/MeIsReallyBa/padavan-4.4.git src
-Cloning into 'src'...
-Updating files:  40% (33312/81454)Updating files:  41% (33397/81454)Updating files:  42% (34211/81454)Updating files:  43% (35026/81454)Updating files:  44% (35840/81454)Updating files:  45% (36655/81454)Updating files:  46% (37469/81454)Updating files:  47% (38284/81454)Updating files:  48% (39098/81454)Updating files:  49% (39913/81454)Updating files:  50% (40727/81454)Updating files:  51% (41542/81454)Updating files:  52% (42357/81454)Updating files:  53% (43171/81454)Updating files:  54% (43986/81454)Updating files:  55% (44800/81454)Updating files:  56% (45615/81454)Updating files:  57% (46429/81454)Updating files:  58% (47244/81454)Updating files:  59% (48058/81454)Updating files:  60% (48873/81454)Updating files:  61% (49687/81454)Updating files:  62% (50502/81454)Updating files:  63% (51317/81454)Updating files:  63% (51763/81454)Updating files:  64% (52131/81454)Updating files:  65% (52946/81454)Updating files:  66% (53760/81454)Updating files:  67% (54575/81454)Updating files:  68% (55389/81454)Updating files:  69% (56204/81454)Updating files:  70% (57018/81454)Updating files:  71% (57833/81454)Updating files:  72% (58647/81454)Updating files:  73% (59462/81454)Updating files:  74% (60276/81454)Updating files:  75% (61091/81454)Updating files:  76% (61906/81454)Updating files:  77% (62720/81454)Updating files:  78% (63535/81454)Updating files:  79% (64349/81454)Updating files:  80% (65164/81454)Updating files:  81% (65978/81454)Updating files:  82% (66793/81454)Updating files:  83% (67607/81454)Updating files:  84% (68422/81454)Updating files:  85% (69236/81454)Updating files:  86% (70051/81454)Updating files:  87% (70865/81454)Updating files:  88% (71680/81454)Updating files:  88% (72375/81454)Updating files:  89% (72495/81454)Updating files:  90% (73309/81454)Updating files:  91% (74124/81454)Updating files:  92% (74938/81454)Updating files:  93% (75753/81454)Updating files:  94% (76567/81454)Updating files:  95% (77382/81454)Updating files:  96% (78196/81454)Updating files:  97% (79011/81454)Updating files:  98% (79825/81454)Updating files:  99% (80640/81454)Updating files: 100% (81454/81454)Updating files: 100% (81454/81454), done.
-+ echo '== 3 toolchain =='
-== 3 toolchain ==
-+ cd src/toolchain-mipsel
-+ sh dl_toolchain.sh
-Download toolchain: mipsel-linux-uclibc.tar.xz
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-100 13.2M  100 13.2M    0     0  51.2M      0 --:--:-- --:--:-- --:--:-- 51.2M
-+ cd /__w/padavan-newifi-d2-build/padavan-newifi-d2-build
-+ echo '== 4 build =='
-== 4 build ==
-+ cd src/trunk
-+ fakeroot ./build_firmware_ci NEWIFI
-======================= BUILD_CI NEWIFI =======================
+-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -DHAVE_SETNS -DHAVE_LIBMNL -fPIC -Dlinux -mips32r2 -march=mips32r2 -mtune=1004kc  -c -o mpls_ntop.o mpls_ntop.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Wall -Wstrict-prototypes  -Wmissing-prototypes -Wmissing-declarations -Wold-style-definition -Wformat=2 -O2 -pipe -I../include -I../include/uapi -DRESOLVE_HOSTNAMES -DLIBDIR=\"/usr/lib\" -DCONFDIR=\"/etc/iproute2\" -DNETNS_RUN_DIR=\"/var/run/netns\" -DNETNS_ETC_DIR=\"/etc/netns\" -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -DHAVE_SETNS -DHAVE_LIBMNL -fPIC -Dlinux -mips32r2 -march=mips32r2 -mtune=1004kc  -c -o mpls_pton.o mpls_pton.c
 ====================================================================================================
-checking for gcc... gcc
-checking whether the C compiler works... 
+flex  -oemp_ematch.lex.c emp_ematch.l
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Wall -Wstrict-prototypes  -Wmissing-prototypes -Wmissing-declarations -Wold-style-definition -Wformat=2 -O2 -pipe -I../include -I../include/uapi -DRESOLVE_HOSTNAMES -DLIBDIR=\"/usr/lib\" -DCONFDIR=\"/etc/iproute2\" -DNETNS_RUN_DIR=\"/var/run/netns\" -DNETNS_ETC_DIR=\"/etc/netns\" -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -DHAVE_SETNS -DHAVE_LIBMNL -DCONFIG_GACT -DCONFIG_GACT_PROB -DYY_NO_INPUT -Dlinux -mips32r2 -march=mips32r2 -mtune=1004kc  -c -o emp_ematch.lex.o emp_ematch.lex.c
 ====================================================================================================
-  LD      certs/built-in.o
-  CC      arch/mips/mm/mmap.o
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -DBOARD_NEWIFI -DBOARD_RAM_SIZE=128 -DBOARD_2G_IN_SOC=0 -DBOARD_5G_IN_SOC=0 -DBOARD_HAS_2G_RADIO=1 -DBOARD_HAS_5G_RADIO=1 -DBOARD_NUM_USB_PORTS=2 -DUSE_SMP -DUSE_IPV6          -DUSE_MT76X2_AP -DUSE_MT76X3_AP        -DUSE_HW_NAT -DUSE_IPV6_HW_NAT    -DUSE_MATCH_CONNTRACK -DUSE_USB_XHCI  -DCONFIG_RALINK_MT7621 -DUSE_MTK_GSW -DUSE_WID_2G=7603 -DUSE_WID_5G=7612 -DFWBLDSTR=\"100\" -DFWREVSTR=\"20261220\" -DUSE_ATA_SUPPORT -DUSE_BLK_DEV_SD -DUTL_HDPARM -DUSE_STORAGE -DAPP_FTPD -DAPP_SMBD -DAPP_SMBD36 -DUSE_USB_SUPPORT -DSRV_LPRD -DSRV_U2EC -DAPP_OPENVPN -DAPP_XUPNPD -DAPP_SSHD -DSUPPORT_PEAP_SSL -DSUPPORT_HTTPS -DAPP_TTYD -DAPP_VLMCSD -DAPP_SHADOWSOCKS -DAPP_ALIDDNS -DAPP_ADBYBY -DAPP_ZEROTIER -DAPP_DDNSTO -DAPP_WIREGUARD -DAPP_SQM -DUSE_SFE -DUSE_IPSET -DSUPPORT_OPENSSL_EC -fPIC -I. -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/shared -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/shared/include   -c -o disk_share.o disk_share.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -DBOARD_NEWIFI -DBOARD_RAM_SIZE=128 -DBOARD_2G_IN_SOC=0 -DBOARD_5G_IN_SOC=0 -DBOARD_HAS_2G_RADIO=1 -DBOARD_HAS_5G_RADIO=1 -DBOARD_NUM_USB_PORTS=2 -DUSE_SMP -DUSE_IPV6          -DUSE_MT76X2_AP -DUSE_MT76X3_AP        -DUSE_HW_NAT -DUSE_IPV6_HW_NAT    -DUSE_MATCH_CONNTRACK -DUSE_USB_XHCI  -DCONFIG_RALINK_MT7621 -DUSE_MTK_GSW -DUSE_WID_2G=7603 -DUSE_WID_5G=7612 -DFWBLDSTR=\"100\" -DFWREVSTR=\"20261220\" -DUSE_ATA_SUPPORT -DUSE_BLK_DEV_SD -DUTL_HDPARM -DUSE_STORAGE -DAPP_FTPD -DAPP_SMBD -DAPP_SMBD36 -DUSE_USB_SUPPORT -DSRV_LPRD -DSRV_U2EC -DAPP_OPENVPN -DAPP_XUPNPD -DAPP_SSHD -DSUPPORT_PEAP_SSL -DSUPPORT_HTTPS -DAPP_TTYD -DAPP_VLMCSD -DAPP_SHADOWSOCKS -DAPP_ALIDDNS -DAPP_ADBYBY -DAPP_ZEROTIER -DAPP_DDNSTO -DAPP_WIREGUARD -DAPP_SQM -DUSE_SFE -DUSE_IPSET -DSUPPORT_OPENSSL_EC -fPIC -I. -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/shared -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/shared/include   -c -o usb_info.o usb_info.c
 ====================================================================================================
-  CC      fs/bad_inode.o
-  CC      mm/mincore.o
+  CC [M]  /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/antfs/antfs-07.19/inode.o
+  CC [M]  /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/antfs/antfs-07.19/super.o
 ====================================================================================================
-  CC      drivers/ata/libata-scsi.o
-  CC      block/blk-merge.o
+	--build=x86_64-pc-linux-gnu ; \
+)
 ====================================================================================================
-  CC      kernel/stop_machine.o
-  CC      drivers/base/regmap/regcache-flat.o
+config.status: creating include/config.h
+config.status: executing depfiles commands
 ====================================================================================================
-  CC      lib/crc-ccitt.o
-  CC      net/bridge/br_ioctl.o
+checking for /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc option to accept ISO C99... none needed
+checking build system type... 
 ====================================================================================================
-  CC      drivers/net/ethernet/raeth/ra_switch.o
-  CC [M]  lib/crc-itu-t.o
+  CC  ../src/crypto/random.c
+  CC  ../src/common/ctrl_iface_common.c
 ====================================================================================================
-  CC [M]  drivers/net/ethernet/raeth/mtk_hnat/hnat_debugfs.o
-  CC      fs/proc/proc_sysctl.o
-====================================================================================================
-  CC      fs/binfmt_script.o
-  CC      fs/binfmt_elf.o
-====================================================================================================
-  CC [M]  drivers/net/wireless/mediatek/mt76x3_ap/../mt76x3/common/cmm_wep.o
-  CC [M]  drivers/net/wireless/mediatek/mt76x2_ap/../mt76x2/common/ee_prom.o
-====================================================================================================
-  CC [M]  drivers/net/wireless/mediatek/mt76x3_ap/../mt76x3/common/cmm_cmd.o
-  CC      net/ipv6/netfilter/nf_dup_ipv6.o
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused '-DRP_VERSION="3.12"' -DUSE_SINGLE_MAC -c -o pppoe-discovery.o -fPIC pppoe-discovery.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused '-DRP_VERSION="3.12"' -DUSE_SINGLE_MAC -c -o discovery.o -fPIC discovery.c
 ====================================================================================================
  }
  ^
 ====================================================================================================
-  CC      net/netfilter/nf_conntrack_proto_udp.o
-  CC      arch/mips/math-emu/dp_tlong.o
+	--build=x86_64-pc-linux-gnu ; \
+)
 ====================================================================================================
-  CC      drivers/tty/sysrq.o
-  CC      net/sunrpc/svcauth_unix.o
+config.status: creating config.h
+config.status: executing depfiles commands
 ====================================================================================================
-  CC      net/wireguard/crypto/zinc/poly1305/poly1305.o
-  CC [M]  drivers/usb/serial/usb_wwan.o
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-g++ -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations  -Wall -Wno-deprecated -std=c++11 -pthread  -DNDEBUG  -DZT_USE_MINIUPNPC -DMINIUPNP_STATICLIB -DMINIUPNPC_SET_SOCKET_TIMEOUT -DMINIUPNPC_GET_SRC_ADDR -D_BSD_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DOS_STRING=\"Linux\" -DMINIUPNPC_VERSION_STRING=\"2.0\" -DUPNP_VERSION_STRING=\"UPnP/1.1\" -DENABLE_STRNATPMPERR -DZT_NO_TYPE_PUNNING -DZT_BUILD_PLATFORM=1 -DZT_BUILD_ARCHITECTURE=5 -DZT_SOFTWARE_UPDATE_DEFAULT="\"disable\"" -D_MT_ALLOCATOR_H -D_POOL_ALLOCATOR_H -D_EXTPTR_ALLOCATOR_H -D_DEBUG_ALLOCATOR_H   -c -o node/SelfAwareness.o node/SelfAwareness.cpp
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-g++ -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations  -Wall -Wno-deprecated -std=c++11 -pthread  -DNDEBUG  -DZT_USE_MINIUPNPC -DMINIUPNP_STATICLIB -DMINIUPNPC_SET_SOCKET_TIMEOUT -DMINIUPNPC_GET_SRC_ADDR -D_BSD_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DOS_STRING=\"Linux\" -DMINIUPNPC_VERSION_STRING=\"2.0\" -DUPNP_VERSION_STRING=\"UPnP/1.1\" -DENABLE_STRNATPMPERR -DZT_NO_TYPE_PUNNING -DZT_BUILD_PLATFORM=1 -DZT_BUILD_ARCHITECTURE=5 -DZT_SOFTWARE_UPDATE_DEFAULT="\"disable\"" -D_MT_ALLOCATOR_H -D_POOL_ALLOCATOR_H -D_EXTPTR_ALLOCATOR_H -D_DEBUG_ALLOCATOR_H   -c -o node/SHA512.o node/SHA512.cpp
 ====================================================================================================
-checking for object suffix... o
-checking whether we are using the GNU C compiler... 
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-g++ -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations  -Wall -Wno-deprecated -std=c++11 -pthread  -DNDEBUG  -DZT_USE_MINIUPNPC -DMINIUPNP_STATICLIB -DMINIUPNPC_SET_SOCKET_TIMEOUT -DMINIUPNPC_GET_SRC_ADDR -D_BSD_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DOS_STRING=\"Linux\" -DMINIUPNPC_VERSION_STRING=\"2.0\" -DUPNP_VERSION_STRING=\"UPnP/1.1\" -DENABLE_STRNATPMPERR -DZT_NO_TYPE_PUNNING -DZT_BUILD_PLATFORM=1 -DZT_BUILD_ARCHITECTURE=5 -DZT_SOFTWARE_UPDATE_DEFAULT="\"disable\"" -D_MT_ALLOCATOR_H -D_POOL_ALLOCATOR_H -D_EXTPTR_ALLOCATOR_H -D_DEBUG_ALLOCATOR_H   -c -o osdep/Http.o osdep/Http.cpp
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-g++ -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations  -Wall -Wno-deprecated -std=c++11 -pthread  -DNDEBUG  -DZT_USE_MINIUPNPC -DMINIUPNP_STATICLIB -DMINIUPNPC_SET_SOCKET_TIMEOUT -DMINIUPNPC_GET_SRC_ADDR -D_BSD_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DOS_STRING=\"Linux\" -DMINIUPNPC_VERSION_STRING=\"2.0\" -DUPNP_VERSION_STRING=\"UPnP/1.1\" -DENABLE_STRNATPMPERR -DZT_NO_TYPE_PUNNING -DZT_BUILD_PLATFORM=1 -DZT_BUILD_ARCHITECTURE=5 -DZT_SOFTWARE_UPDATE_DEFAULT="\"disable\"" -D_MT_ALLOCATOR_H -D_POOL_ALLOCATOR_H -D_EXTPTR_ALLOCATOR_H -D_DEBUG_ALLOCATOR_H   -c -o osdep/OSUtils.o osdep/OSUtils.cpp
 ====================================================================================================
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I../ncurses -I. -I../include -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include  -D__linux__ -Dunix -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -DNDEBUG -Dlinux -Os -fomit-frame-pointer -pipe -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections --param max-inline-insns-single=1200 -mips32r2 -march=mips32r2 -mtune=1004kc -c ../ncurses/./base/lib_erase.c -o ../objects/lib_erase.o
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I../ncurses -I. -I../include -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include  -D__linux__ -Dunix -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -DNDEBUG -Dlinux -Os -fomit-frame-pointer -pipe -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections --param max-inline-insns-single=1200 -mips32r2 -march=mips32r2 -mtune=1004kc -c ../ncurses/./base/lib_flash.c -o ../objects/lib_flash.o
+	patch -d openssh-8.1p1 -p1 -i ../openssh-orig.patch; \
+fi )
 ====================================================================================================
-checking size of dev_t... 8
-checking size of fpos_t... 
+checking for library containing inet_ntop... none required
+checking for library containing gethostbyname... 
 ====================================================================================================
-checking 32-bit host C ABI... yes
-checking for the common suffixes of directories in the library search path... lib,lib
+checking for EVP_MD_CTX_init... no
+checking for HMAC_CTX_init... 
 ====================================================================================================
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc  -I. -Iinclude -fPIC -mabi=32 -mips2 -Wa,--noexecstack -mips32r2 -march=mips32r2 -mtune=1004kc -O3 -mips32r2 -march=mips32r2 -mtune=1004kc -fomit-frame-pointer -pipe -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BN_ASM_MONT -DSHA1_ASM -DSHA256_ASM -DAES_ASM -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/engines-1.1\"" -DNDEBUG  -MMD -MF crypto/bio/bss_dgram.d.tmp -MT crypto/bio/bss_dgram.o -c -o crypto/bio/bss_dgram.o crypto/bio/bss_dgram.c
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc  -I. -Iinclude -fPIC -mabi=32 -mips2 -Wa,--noexecstack -mips32r2 -march=mips32r2 -mtune=1004kc -O3 -mips32r2 -march=mips32r2 -mtune=1004kc -fomit-frame-pointer -pipe -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BN_ASM_MONT -DSHA1_ASM -DSHA256_ASM -DAES_ASM -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/engines-1.1\"" -DNDEBUG  -MMD -MF crypto/bio/bss_fd.d.tmp -MT crypto/bio/bss_fd.o -c -o crypto/bio/bss_fd.o crypto/bio/bss_fd.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -pipe -Wno-error=format-truncation -Wall -Wextra -Wpointer-arith -Wuninitialized -Wsign-compare -Wformat-security -Wsizeof-pointer-memaccess -Wno-pointer-sign -Wno-unused-result -fno-strict-aliasing -D_FORTIFY_SOURCE=2 -ftrapv -fno-builtin-memset -fPIE   -I. -I.  -D_XOPEN_SOURCE=600 -D_BSD_SOURCE -D_DEFAULT_SOURCE -DSSHDIR=\"/etc/storage/openssh\" -D_PATH_SSH_PROGRAM=\"/usr/bin/ssh\" -D_PATH_SSH_ASKPASS_DEFAULT=\"/usr/libexec/ssh-askpass\" -D_PATH_SFTP_SERVER=\"/usr/libexec/sftp-server\" -D_PATH_SSH_KEY_SIGN=\"/usr/libexec/ssh-keysign\" -D_PATH_SSH_PKCS11_HELPER=\"/usr/libexec/ssh-pkcs11-helper\" -D_PATH_SSH_PIDDIR=\"/var/run\" -D_PATH_PRIVSEP_CHROOT_DIR=\"/var/empty\" -DHAVE_CONFIG_H -c sshbuf-misc.c -o sshbuf-misc.o
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -pipe -Wno-error=format-truncation -Wall -Wextra -Wpointer-arith -Wuninitialized -Wsign-compare -Wformat-security -Wsizeof-pointer-memaccess -Wno-pointer-sign -Wno-unused-result -fno-strict-aliasing -D_FORTIFY_SOURCE=2 -ftrapv -fno-builtin-memset -fPIE   -I. -I.. -I. -I./..  -D_XOPEN_SOURCE=600 -D_BSD_SOURCE -D_DEFAULT_SOURCE -DHAVE_CONFIG_H -c bsd-err.c
 ====================================================================================================
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc  -I. -Iinclude -fPIC -mabi=32 -mips2 -Wa,--noexecstack -mips32r2 -march=mips32r2 -mtune=1004kc -O3 -mips32r2 -march=mips32r2 -mtune=1004kc -fomit-frame-pointer -pipe -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BN_ASM_MONT -DSHA1_ASM -DSHA256_ASM -DAES_ASM -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/engines-1.1\"" -DNDEBUG  -MMD -MF ssl/ssl_ciph.d.tmp -MT ssl/ssl_ciph.o -c -o ssl/ssl_ciph.o ssl/ssl_ciph.c
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc  -I. -Iinclude -fPIC -mabi=32 -mips2 -Wa,--noexecstack -mips32r2 -march=mips32r2 -mtune=1004kc -O3 -mips32r2 -march=mips32r2 -mtune=1004kc -fomit-frame-pointer -pipe -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_IPV6=1 -DOPENSSL_PREFER_CHACHA_OVER_GCM -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BN_ASM_MONT -DSHA1_ASM -DSHA256_ASM -DAES_ASM -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/engines-1.1\"" -DNDEBUG  -MMD -MF ssl/ssl_conf.d.tmp -MT ssl/ssl_conf.o -c -o ssl/ssl_conf.o ssl/ssl_conf.c
+)
+checking build system type... 
 ====================================================================================================
-then mv -f ".deps/linux.Tpo" ".deps/linux.Plo"; else rm -f ".deps/linux.Tpo"; exit 1; fi
- /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -Werror -Os -fomit-frame-pointer -pipe -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Dlinux -D__linux__ -Dunix -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -Wno-format-truncation -Wno-format-truncation -MT linux.lo -MD -MP -MF .deps/linux.Tpo -c linux.c -o linux.o
+checking for nl_langinfo and CODESET... yes
+checking for a traditional french locale... 
 ====================================================================================================
-checking for size_t... yes
-checking for __thread support... 
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I..   -D_GNU_SOURCE -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include   -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -Wall -MT malloc/scratch_buffer_grow.o -MD -MP -MF $depbase.Tpo -c -o malloc/scratch_buffer_grow.o malloc/scratch_buffer_grow.c &&\
+mv -f $depbase.Tpo $depbase.Po
 ====================================================================================================
-  CC       src/libuv_la-timer.lo
-  CC       src/libuv_la-uv-data-getter-setters.lo
+libtoolize: copying file 'm4/lt~obsolete.m4'
+libtoolize: Remember to add 'LT_INIT' to configure.ac.
 ====================================================================================================
-[ 46%] Building C object lib/CMakeFiles/websockets.dir/misc/dir.c.o
-[ 47%] Building C object lib/CMakeFiles/websockets_shared.dir/misc/lwsac/cached-file.c.o
+checking for memset... yes
+checking for vsnprintf... 
 ====================================================================================================
-  CC       libpcre16_la-pcre16_dfa_exec.lo
-  CC       libpcre16_la-pcre16_exec.lo
+config.status: include/openvpn-plugin.h is unchanged
+config.status: executing depfiles commands
+====================================================================================================
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I../.. -I../../include  -I../../include -I../../src/compat        -DPLUGIN_LIBDIR=\"/usr/lib/openvpn/plugins\"  -Wall -Wno-unused-parameter -Wno-unused-function -Wno-stringop-truncation -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -fvisibility=hidden -ffunction-sections -fdata-sections -fvisibility=hidden -std=c99 -MT schedule.o -MD -MP -MF .deps/schedule.Tpo -c -o schedule.o schedule.c
+mv -f .deps/run_command.Tpo .deps/run_command.Po
+====================================================================================================
+checking for sigaction... yes
+checking for library containing dnet_htoa... 
+====================================================================================================
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... 
+====================================================================================================
+checking for strdup prototype... yes
+checking for strerror prototype... 
+====================================================================================================
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -D_GNU_SOURCE -Wall -Wno-parentheses  -DHAVE_CONFIG_H -I.  -I.   -c -o xio-gopen.o xio-gopen.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -D_GNU_SOURCE -Wall -Wno-parentheses  -DHAVE_CONFIG_H -I.  -I.   -c -o xio-creat.o xio-creat.c
+====================================================================================================
+checking for struct stat.st_rdev... yes
+checking for ino_t... 
+====================================================================================================
+checking for struct addrinfo... yes
+checking for struct sockaddr... 
+====================================================================================================
+checking for __dup... no
+checking for __dup2... no
+====================================================================================================
+config.status: creating script/findsmb
+config.status: creating smbadduser
+====================================================================================================
+Compiling lib/charcnv.c
+Compiling lib/clobber.c
+====================================================================================================
+Compiling librpc/gen_ndr/ndr_named_pipe_auth.c
+Compiling librpc/gen_ndr/ndr_nbt.c
+====================================================================================================
+Compiling librpc/gen_ndr/ndr_srvsvc_c.c
+Compiling librpc/gen_ndr/ndr_svcctl.c
+====================================================================================================
+                                                                                   ^~~~~~~~
+Compiling libsmb/clireadwrite.c
+====================================================================================================
+Compiling rpc_server/spoolss/srv_spoolss_nt.c
+Compiling rpc_server/spoolss/srv_spoolss_util.c
+====================================================================================================
+Compiling utils/net_rpc.c
+Compiling utils/net_rpc_samsync.c
+====================================================================================================
+Compiling rpcclient/cmd_dssetup.c
+Compiling rpcclient/cmd_echo.c
+====================================================================================================
+checking whether byte ordering is bigendian... no
+checking for inline... 
 ====================================================================================================
 checking that generated files are newer than configure... done
 configure: creating ./config.status
 ====================================================================================================
-  CC       crypto_generichash/blake2b/ref/libsodium_la-generichash_blake2b.lo
-  CC       crypto_hash/libsodium_la-crypto_hash.lo
+  CC       src/libcork/posix/libcork_la-env.lo
+  CC       src/libcork/posix/libcork_la-exec.lo
 ====================================================================================================
-  CC       sodium/libsodium_la-runtime.lo
-  CC       sodium/libsodium_la-utils.lo
+  CCLD     ss-redir
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/toolchain-mipsel/toolchain-4.4.x/bin/../lib/gcc/mipsel-linux-uclibc/7.4.0/../../../../mipsel-linux-uclibc/bin/ld: warning: libz.so.1, needed by /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/libmbedcrypto.so, not found (try using -rpath or -rpath-link)
 ====================================================================================================
-[ 97%] Building C object library/CMakeFiles/mbedtls.dir/ssl_ticket.c.o
-[ 98%] Building C object library/CMakeFiles/mbedtls.dir/ssl_tls.c.o
+make -C minieap-0.92.1-pdv LIBICONV_STANDALONE=true
+make[3]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/minieap/minieap-0.92.1-pdv'
 ====================================================================================================
-config.status: creating lib/curl_config.h
-config.status: executing depfiles commands
-====================================================================================================
-config.status: creating lib/curl_config.h
-config.status: executing depfiles commands
-====================================================================================================
-  CC       curl-tool_util.o
-  CC       curl-tool_vms.o
-====================================================================================================
-checking if the linker (/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-ld) is GNU ld... yes
-checking for shared library run path origin... 
-====================================================================================================
--- Looking for include file netinet/in.h - found
--- Looking for include file netinet/tcp.h
-====================================================================================================
-  CC      coreutils/test_ptr_hack.o
-  CC      libbb/full_write.o
-====================================================================================================
-/bin/bash ../libtool  --tag=CC   --mode=compile /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I..  -D_LARGEFILE_SOURCE=1 -D_LARGE_FILES -D_FILE_OFFSET_BITS=64 -D_REENTRANT 	-DXTABLES_LIBDIR=\"/usr/lib/xtables\" -DXTABLES_INTERNAL -I../include -I../include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include  -Wall -Waggregate-return -Wmissing-declarations 	-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes 	-Wlogical-op 	-Winline -pipe -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -MT libip4tc.lo -MD -MP -MF .deps/libip4tc.Tpo -c -o libip4tc.lo libip4tc.c
-libtool: compile:  /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I.. -D_LARGEFILE_SOURCE=1 -D_LARGE_FILES -D_FILE_OFFSET_BITS=64 -D_REENTRANT -DXTABLES_LIBDIR=\"/usr/lib/xtables\" -DXTABLES_INTERNAL -I../include -I../include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Wlogical-op -Winline -pipe -Os -fomit-frame-pointer -pipe -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -MT libip4tc.lo -MD -MP -MF .deps/libip4tc.Tpo -c libip4tc.c -o libip4tc.o
+echo timestamp > initialize.lo
+/bin/sh ../libtool --mode=compile /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -I.. -I. -I./include -I./common -I../../shared -g -W -Wall  -Wno-unused  -g -Os -g -W -Wall  -Wno-unused  -DHAVE_CONFIG_H -DWINDOW_1 -DTEST_WRITE -DNODEBUG -DLPR_with_ASUS  -DUSBONLY  -c ./common/linelist.c
 ====================================================================================================
 Build script is exited
-xshared.c: In function 'parse_wait_interval':
-xshared.c:418:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
- inline bool xs_has_arg(int argc, char *argv[])
-             ^~~~~~~~~~
-xshared.c:348:11: note: called from here
-  else if (xs_has_arg(argc, argv))
-           ^~~~~~~~~~~~~~~~~~~~~~
-mv -f .deps/xtables_legacy_multi-xshared.Tpo .deps/xtables_legacy_multi-xshared.Po
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I..  -D_LARGEFILE_SOURCE=1 -D_LARGE_FILES -D_FILE_OFFSET_BITS=64 -D_REENTRANT 	-DXTABLES_LIBDIR=\"/usr/lib/xtables\" -DXTABLES_INTERNAL -I../include -I../include -I.. -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include     -Wall -Waggregate-return -Wmissing-declarations 	-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes 	-Wlogical-op 	-Winline -pipe -DALL_INCLUSIVE -DENABLE_IPV4 -DENABLE_IPV6 -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -MT xtables_legacy_multi-iptables-restore.o -MD -MP -MF .deps/xtables_legacy_multi-iptables-restore.Tpo -c -o xtables_legacy_multi-iptables-restore.o `test -f 'iptables-restore.c' || echo './'`iptables-restore.c
-mv -f .deps/xtables_legacy_multi-iptables-restore.Tpo .deps/xtables_legacy_multi-iptables-restore.Po
-/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -DHAVE_CONFIG_H -I. -I..  -D_LARGEFILE_SOURCE=1 -D_LARGE_FILES -D_FILE_OFFSET_BITS=64 -D_REENTRANT 	-DXTABLES_LIBDIR=\"/usr/lib/xtables\" -DXTABLES_INTERNAL -I../include -I../include -I.. -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include/uapi -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x/include     -Wall -Waggregate-return -Wmissing-declarations 	-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes 	-Wlogical-op 	-Winline -pipe -DALL_INCLUSIVE -DENABLE_IPV4 -DENABLE_IPV6 -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -MT xtables_legacy_multi-iptables-save.o -MD -MP -MF .deps/xtables_legacy_multi-iptables-save.Tpo -c -o xtables_legacy_multi-iptables-save.o `test -f 'iptables-save.c' || echo './'`iptables-save.c
-mv -f .deps/xtables_legacy_multi-iptables-save.Tpo .deps/xtables_legacy_multi-iptables-save.Po
-/bin/bash ../libtool  --tag=CC   --mode=link /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Wall -Waggregate-return -Wmissing-declarations 	-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes 	-Wlogical-op 	-Winline -pipe -DALL_INCLUSIVE -DENABLE_IPV4 -DENABLE_IPV6 -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections  -L/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib -Wl,--gc-sections -Wl,--gc-sections -o xtables-legacy-multi xtables_legacy_multi-xtables-legacy-multi.o xtables_legacy_multi-iptables-xml.o xtables_legacy_multi-iptables-standalone.o xtables_legacy_multi-iptables.o xtables_legacy_multi-ip6tables-standalone.o xtables_legacy_multi-ip6tables.o xtables_legacy_multi-xshared.o xtables_legacy_multi-iptables-restore.o xtables_legacy_multi-iptables-save.o ../extensions/libext.a ../libiptc/libip4tc.la ../extensions/libext4.a ../libiptc/libip6tc.la ../extensions/libext6.a ../libxtables/libxtables.la -lm 
-libtool: link: /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Wlogical-op -Winline -pipe -DALL_INCLUSIVE -DENABLE_IPV4 -DENABLE_IPV6 -Os -fomit-frame-pointer -pipe -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -ffunction-sections -fdata-sections -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--gc-sections -o xtables-legacy-multi xtables_legacy_multi-xtables-legacy-multi.o xtables_legacy_multi-iptables-xml.o xtables_legacy_multi-iptables-standalone.o xtables_legacy_multi-iptables.o xtables_legacy_multi-ip6tables-standalone.o xtables_legacy_multi-ip6tables.o xtables_legacy_multi-xshared.o xtables_legacy_multi-iptables-restore.o xtables_legacy_multi-iptables-save.o  -L/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib ../extensions/libext.a ../libiptc/.libs/libip4tc.a ../extensions/libext4.a ../libiptc/.libs/libip6tc.a ../extensions/libext6.a ../libxtables/.libs/libxtables.a -lm
-sed \
-	-e '/@MATCH@/ r ../extensions/matches.man' \
-	-e '/@TARGET@/ r ../extensions/targets.man' iptables-extensions.8.tmpl >iptables-extensions.8;
-make[6]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7/iptables'
-make[5]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7/iptables'
-make[5]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7'
-make[5]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7'
-make[4]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7'
-make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables/iptables-1.8.7'
-make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/iptables'
-make[2]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/ipset'
-( if [ -f ./config_done ]; then \
-	echo "the same configuration"; \
-else \
-	make configure && touch config_done; \
-fi )
-make[3]: Entering directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/ipset'
-( cd ipset-7.11 ; \
-./autogen.sh ; \
-PKG_CONFIG_PATH=/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib/pkgconfig \
-./configure \
-	--prefix= \
-	--enable-static \
-	--disable-shared \
-	libmnl_CFLAGS="-I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include" \
-	libmnl_LIBS="-L/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/lib -lmnl" \
-	--with-kmod=yes \
-	--with-kbuild=/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/linux-4.4.x \
-	--host=mipsel-linux \
-	--build=x86_64-pc-linux-gnu ; \
-)
-libtoolize: putting auxiliary files in AC_CONFIG_AUX_DIR, 'build-aux'.
-libtoolize: copying file 'build-aux/ltmain.sh'
-libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
-libtoolize: copying file 'm4/libtool.m4'
-libtoolize: copying file 'm4/ltargz.m4'
-libtoolize:   error: '/usr/share/aclocal/ltdl.m4' does not exist.
-autoreconf: libtoolize failed with exit status: 1
-/bin/sh: 3: ./configure: not found
-make[3]: *** [Makefile:17: configure] Error 127
-make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/ipset'
-make[2]: *** [Makefile:10: config_test] Error 2
-make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/ipset'
+./common/utilities.c:521:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  if( s2 ) strcpy( s1+len, s2 ); len += strlen(s1+len);
+  ^~
+./common/utilities.c:521:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  if( s2 ) strcpy( s1+len, s2 ); len += strlen(s1+len);
+                                 ^~~
+./common/utilities.c:522:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  if( s3 ) strcpy( s1+len, s3 ); len += strlen(s1+len);
+  ^~
+./common/utilities.c:522:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  if( s3 ) strcpy( s1+len, s3 ); len += strlen(s1+len);
+                                 ^~~
+./common/utilities.c:523:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  if( s4 ) strcpy( s1+len, s4 ); len += strlen(s1+len);
+  ^~
+./common/utilities.c:523:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  if( s4 ) strcpy( s1+len, s4 ); len += strlen(s1+len);
+                                 ^~~
+./common/utilities.c: In function 'timeout_alarm':
+./common/utilities.c:940:2: warning: implicit declaration of function 'send_ack_packet' [-Wimplicit-function-declaration]
+  send_ack_packet(currten_sock, ACK_FAIL);//JY1120
+  ^~~~~~~~~~~~~~~
+./common/utilities.c: In function 'Get_max_fd':
+./common/utilities.c:631:1: warning: control reaches end of non-void function [-Wreturn-type]
+ {}
+ ^
+./common/utilities.c: In function 'Read_write_timeout':
+./common/utilities.c:783:1: warning: control reaches end of non-void function [-Wreturn-type]
+ {}
+ ^
+echo timestamp > utilities.lo
+/bin/sh ../libtool --mode=compile /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -I.. -I. -I./include -I./common -I../../shared -g -W -Wall  -Wno-unused  -g -Os -g -W -Wall  -Wno-unused  -DHAVE_CONFIG_H -DWINDOW_1 -DTEST_WRITE -DNODEBUG -DLPR_with_ASUS  -DUSBONLY  -c ./common/vars.c
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -Os -fomit-frame-pointer -pipe -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -I.. -I. -I./include -I./common -I../../shared -g -W -Wall -Wno-unused -g -Os -g -W -Wall -Wno-unused -DHAVE_CONFIG_H -DWINDOW_1 -DTEST_WRITE -DNODEBUG -DLPR_with_ASUS -DUSBONLY -c ./common/vars.c -o vars.o
+echo timestamp > vars.lo
+/bin/sh ../libtool --mode=link /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -L../../shared -lshared -o liblpr.la child.lo controlword.lo debug.lo errormsg.lo fileopen.lo gethostinfo.lo getopt.lo getprinter.lo getqueue.lo globmatch.lo initialize.lo linelist.lo linksupport.lo lockfile.lo lpd_control.lo lpd_dispatch.lo lpd_jobs.lo lpd_rcvjob.lo lpd_remove.lo  lpd_status.lo permission.lo plp_snprintf.lo printjob.lo proctitle.lo utilities.lo vars.lo   -rpath /usr/local/lib
+mkdir .libs
+rm -fr .libs/liblpr.la .libs/liblpr.* .libs/liblpr.*
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-ar cru .libs/liblpr.a  child.o controlword.o debug.o errormsg.o fileopen.o gethostinfo.o getopt.o getprinter.o getqueue.o globmatch.o initialize.o linelist.o linksupport.o lockfile.o lpd_control.o lpd_dispatch.o lpd_jobs.o lpd_rcvjob.o lpd_remove.o lpd_status.o permission.o plp_snprintf.o printjob.o proctitle.o utilities.o vars.o 
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-ranlib .libs/liblpr.a
+creating liblpr.la
+(cd .libs && rm -f liblpr.la && ln -s ../liblpr.la liblpr.la)
+/bin/sh ../libtool --mode=link /__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -L../../shared -lshared -o lpd lpd.o liblpr.la 
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -o lpd lpd.o  -L/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/shared ./.libs/liblpr.a -lshared
+set -e; \
+rm -f lpd.conf ; \
+echo "# lpd.conf" >/tmp/lpd.conf.$$ ; \
+echo "# VERSION=3.8.22" >>/tmp/lpd.conf.$$ ; \
+/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/../toolchain-mipsel/toolchain-4.4.x/bin/mipsel-linux-uclibc-gcc -mips32r2 -march=mips32r2 -mtune=1004kc -E -Os -fomit-frame-pointer -pipe  -Dlinux -D__linux__ -Dunix -DEMBED -I/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/stage/include -Wall -Wno-trigraphs -Wno-strict-aliasing -Wno-format-security -fno-tree-slsr -fno-aggressive-loop-optimizations -Wno-pointer-sign -Wno-unused -I.. -I. -I./include -I./common -I../../shared -g -W -Wall  -Wno-unused  -g -Os -g -W -Wall  -Wno-unused  -DHAVE_CONFIG_H -DWINDOW_1 -DTEST_WRITE -DNODEBUG -DLPR_with_ASUS  -DUSBONLY  -C ./common/vars.c \
+ | /bin/sh ../UTILS/make_lpd_conf >>/tmp/lpd.conf.$$ ; \
+chmod 644 /tmp/lpd.conf.$$ ; \
+cp /tmp/lpd.conf.$$ lpd.conf ; rm /tmp/lpd.conf.$$
+../UTILS/make_lpd_conf: 16: gawk: not found
+../UTILS/make_lpd_conf: 28: gawk: not found
+make[3]: *** [Makefile:338: lpd.conf] Error 127
+make[3]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/LPRng/src'
+make[2]: *** [Makefile:120: src] Error 2
+make[2]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user/LPRng'
 make[1]: *** [Makefile:235: all] Error 2
 make[1]: Leaving directory '/__w/padavan-newifi-d2-build/padavan-newifi-d2-build/src/trunk/user'
 make: *** [Makefile:196: user_only] Error 2
